@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-31T14:50:00Z",
+  "title": "Design System: Открытка",
+  "extensions": {
+    "colorMeta": {
+      "night": {
+        "role": "neutral",
+        "displayName": "Polar Night",
+        "canonical": "#09142a",
+        "tonalRamp": [
+          "oklch(0.15 0.035 262)",
+          "oklch(0.27 0.06 262)",
+          "oklch(0.39 0.08 262)",
+          "oklch(0.5 0.09 262)",
+          "oklch(0.62 0.09 262)",
+          "oklch(0.73 0.07 262)",
+          "oklch(0.84 0.045 262)",
+          "oklch(0.95 0.015 262)"
+        ]
+      },
+      "violet-deep": {
+        "role": "neutral",
+        "displayName": "Violet Deep",
+        "canonical": "#1e2256",
+        "tonalRamp": [
+          "oklch(0.15 0.05 278)",
+          "oklch(0.27 0.1 278)",
+          "oklch(0.39 0.12 278)",
+          "oklch(0.5 0.13 278)",
+          "oklch(0.62 0.13 278)",
+          "oklch(0.73 0.1 278)",
+          "oklch(0.84 0.06 278)",
+          "oklch(0.95 0.02 278)"
+        ]
+      },
+      "polar-black": {
+        "role": "neutral",
+        "displayName": "Polar Black",
+        "canonical": "#02050f",
+        "tonalRamp": [
+          "oklch(0.15 0.025 265)",
+          "oklch(0.27 0.04 265)",
+          "oklch(0.39 0.05 265)",
+          "oklch(0.5 0.055 265)",
+          "oklch(0.62 0.055 265)",
+          "oklch(0.73 0.045 265)",
+          "oklch(0.84 0.03 265)",
+          "oklch(0.95 0.01 265)"
+        ]
+      },
+      "halo-ink": {
+        "role": "neutral",
+        "displayName": "Halo Ink",
+        "canonical": "#030816",
+        "tonalRamp": [
+          "oklch(0.15 0.03 262)",
+          "oklch(0.27 0.045 262)",
+          "oklch(0.39 0.055 262)",
+          "oklch(0.5 0.06 262)",
+          "oklch(0.62 0.06 262)",
+          "oklch(0.73 0.05 262)",
+          "oklch(0.84 0.03 262)",
+          "oklch(0.95 0.01 262)"
+        ]
+      },
+      "aurora-green": {
+        "role": "secondary",
+        "displayName": "Aurora Green",
+        "canonical": "#5cf2a8",
+        "tonalRamp": [
+          "oklch(0.15 0.03 158)",
+          "oklch(0.27 0.06 158)",
+          "oklch(0.39 0.09 158)",
+          "oklch(0.5 0.12 158)",
+          "oklch(0.62 0.15 158)",
+          "oklch(0.73 0.17 158)",
+          "oklch(0.86 0.17 158)",
+          "oklch(0.95 0.06 158)"
+        ]
+      },
+      "aurora-violet": {
+        "role": "secondary",
+        "displayName": "Aurora Violet",
+        "canonical": "#a46cff",
+        "tonalRamp": [
+          "oklch(0.15 0.07 298)",
+          "oklch(0.27 0.13 298)",
+          "oklch(0.39 0.18 298)",
+          "oklch(0.5 0.21 298)",
+          "oklch(0.64 0.21 298)",
+          "oklch(0.73 0.16 298)",
+          "oklch(0.84 0.09 298)",
+          "oklch(0.95 0.025 298)"
+        ]
+      },
+      "ice": {
+        "role": "neutral",
+        "displayName": "Ice",
+        "canonical": "#cde3ee",
+        "tonalRamp": [
+          "oklch(0.15 0.015 230)",
+          "oklch(0.27 0.025 230)",
+          "oklch(0.39 0.035 230)",
+          "oklch(0.5 0.04 230)",
+          "oklch(0.62 0.045 230)",
+          "oklch(0.73 0.045 230)",
+          "oklch(0.9 0.028 230)",
+          "oklch(0.95 0.012 230)"
+        ]
+      },
+      "frost": {
+        "role": "neutral",
+        "displayName": "Frost",
+        "canonical": "#f3faff",
+        "tonalRamp": [
+          "oklch(0.15 0.01 240)",
+          "oklch(0.27 0.018 240)",
+          "oklch(0.39 0.022 240)",
+          "oklch(0.5 0.025 240)",
+          "oklch(0.62 0.028 240)",
+          "oklch(0.73 0.028 240)",
+          "oklch(0.84 0.022 240)",
+          "oklch(0.98 0.01 240)"
+        ]
+      },
+      "frost-shade": {
+        "role": "neutral",
+        "displayName": "Frost Shade",
+        "canonical": "#cfe6f2",
+        "tonalRamp": [
+          "oklch(0.15 0.015 232)",
+          "oklch(0.27 0.025 232)",
+          "oklch(0.39 0.035 232)",
+          "oklch(0.5 0.042 232)",
+          "oklch(0.62 0.047 232)",
+          "oklch(0.73 0.047 232)",
+          "oklch(0.91 0.03 232)",
+          "oklch(0.95 0.015 232)"
+        ]
+      },
+      "frost-mint": {
+        "role": "neutral",
+        "displayName": "Frost Mint",
+        "canonical": "#9fe8cf",
+        "tonalRamp": [
+          "oklch(0.15 0.025 170)",
+          "oklch(0.27 0.045 170)",
+          "oklch(0.39 0.06 170)",
+          "oklch(0.5 0.075 170)",
+          "oklch(0.62 0.085 170)",
+          "oklch(0.73 0.09 170)",
+          "oklch(0.86 0.082 170)",
+          "oklch(0.95 0.035 170)"
+        ]
+      },
+      "amber": {
+        "role": "primary",
+        "displayName": "Amber",
+        "canonical": "#f2a838",
+        "tonalRamp": [
+          "oklch(0.15 0.035 72)",
+          "oklch(0.27 0.065 72)",
+          "oklch(0.39 0.09 72)",
+          "oklch(0.5 0.11 72)",
+          "oklch(0.62 0.135 72)",
+          "oklch(0.78 0.15 72)",
+          "oklch(0.86 0.11 72)",
+          "oklch(0.95 0.04 72)"
+        ]
+      },
+      "amber-light": {
+        "role": "primary",
+        "displayName": "Amber Light",
+        "canonical": "#ffd27a",
+        "tonalRamp": [
+          "oklch(0.15 0.03 80)",
+          "oklch(0.27 0.055 80)",
+          "oklch(0.39 0.08 80)",
+          "oklch(0.5 0.1 80)",
+          "oklch(0.62 0.12 80)",
+          "oklch(0.73 0.13 80)",
+          "oklch(0.88 0.12 80)",
+          "oklch(0.95 0.05 80)"
+        ]
+      },
+      "amber-deep": {
+        "role": "primary",
+        "displayName": "Amber Deep",
+        "canonical": "#ec8b24",
+        "tonalRamp": [
+          "oklch(0.15 0.035 60)",
+          "oklch(0.27 0.065 60)",
+          "oklch(0.39 0.095 60)",
+          "oklch(0.5 0.12 60)",
+          "oklch(0.72 0.16 60)",
+          "oklch(0.78 0.13 60)",
+          "oklch(0.86 0.09 60)",
+          "oklch(0.95 0.035 60)"
+        ]
+      },
+      "amber-ink": {
+        "role": "primary",
+        "displayName": "Amber Ink",
+        "canonical": "#421b08",
+        "tonalRamp": [
+          "oklch(0.15 0.04 46)",
+          "oklch(0.28 0.07 46)",
+          "oklch(0.39 0.095 46)",
+          "oklch(0.5 0.12 46)",
+          "oklch(0.62 0.13 46)",
+          "oklch(0.73 0.11 46)",
+          "oklch(0.84 0.07 46)",
+          "oklch(0.95 0.025 46)"
+        ]
+      },
+      "night-glass": {
+        "role": "neutral",
+        "displayName": "Night Glass",
+        "canonical": "rgb(9 20 42 / 85%)",
+        "tonalRamp": [
+          "oklch(0.15 0.035 262)",
+          "oklch(0.27 0.06 262)",
+          "oklch(0.39 0.08 262)",
+          "oklch(0.5 0.09 262)",
+          "oklch(0.62 0.09 262)",
+          "oklch(0.73 0.07 262)",
+          "oklch(0.84 0.045 262)",
+          "oklch(0.95 0.015 262)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Finale greeting written by stars; fitted to its box."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The gathered balloon phrase."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Stage prompts."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "The letter."
+      },
+      "prediction": {
+        "displayName": "Prediction",
+        "purpose": "Card faces."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Control labels."
+      },
+      "digit": {
+        "displayName": "Digit",
+        "purpose": "Date drum numbers."
+      }
+    },
+    "shadows": [
+      {
+        "name": "amber-glow",
+        "value": "0 2px 17px rgb(242 168 56 / 55%), inset 0 0 8px rgb(255 222 150 / 55%)",
+        "purpose": "Primary buttons."
+      },
+      {
+        "name": "lock-lift",
+        "value": "0 10px 30px rgb(0 0 0 / 45%)",
+        "purpose": "Lock body."
+      },
+      {
+        "name": "card-lift",
+        "value": "0 10px 24px rgb(0 0 0 / 42%)",
+        "purpose": "Cards."
+      },
+      {
+        "name": "card-frost",
+        "value": "inset 0 0 22px rgb(205 227 238 / 45%)",
+        "purpose": "Frost on card backs."
+      },
+      {
+        "name": "text-halo",
+        "value": "0 2px 14px rgb(3 8 22 / 95%)",
+        "purpose": "Text directly on the sky."
+      },
+      {
+        "name": "hint-peak",
+        "value": "drop-shadow(0 0 18px rgb(255 190 80 / 95%))",
+        "purpose": "Next thing to touch."
+      },
+      {
+        "name": "candle-glow",
+        "value": "drop-shadow(0 0 14px rgb(255 170 60 / 70%))",
+        "purpose": "Lit candles."
+      }
+    ],
+    "motion": [
+      {
+        "name": "card-flip",
+        "value": "0.75s cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Card turn."
+      },
+      {
+        "name": "hint-pulse",
+        "value": "1.5s ease-in-out infinite alternate",
+        "purpose": "Idle hint."
+      },
+      {
+        "name": "balloon-bob",
+        "value": "3.6s ease-in-out infinite alternate",
+        "purpose": "Floating balloons."
+      },
+      {
+        "name": "flame-flicker",
+        "value": "0.45s ease-in-out infinite alternate",
+        "purpose": "Candle flames."
+      },
+      {
+        "name": "gift-approach",
+        "value": "1.3s power3.inOut (GSAP)",
+        "purpose": "Box comes close."
+      },
+      {
+        "name": "enter",
+        "value": "0.6–0.8s power3.out (GSAP), 0.15s stagger",
+        "purpose": "Stage elements arriving."
+      },
+      {
+        "name": "star-gather",
+        "value": "2.2s quartic ease-out",
+        "purpose": "Stars forming the greeting."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "landscape",
+        "value": "(min-aspect-ratio: 4/5)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action on a screen.",
+      "html": "<button class=\"ds-btn-primary\">Открыть</button>",
+      "css": ".ds-btn-primary { min-height: 56px; padding: 0 30px; border: 2px solid var(--amber-light, #ffd27a); border-radius: 16px; background: linear-gradient(165deg, #fbbf4a 0%, var(--amber, #f2a838) 45%, var(--amber-deep, #ec8b24) 100%); box-shadow: 0 2px 17px rgb(242 168 56 / 55%), inset 0 0 8px rgb(255 222 150 / 55%); color: var(--amber-ink, #421b08); font: 600 21px/1.1 Akt, system-ui, sans-serif; cursor: pointer; } .ds-btn-primary:active { filter: brightness(1.1); } .ds-btn-primary:focus-visible { outline: 3px solid var(--ice, #cde3ee); outline-offset: 4px; }"
+    },
+    {
+      "name": "Help Button",
+      "kind": "button",
+      "refersTo": "button-help",
+      "description": "Appears after idle time and performs the step.",
+      "html": "<button class=\"ds-help\" aria-label=\"Помочь\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M9 18h6M10 22h4M9 14c-.2-1-.8-1.8-1.5-2.5A5 5 0 0 1 6 8a6 6 0 0 1 12 0c0 1.3-.5 2.6-1.5 3.5-.8.8-1.3 1.5-1.5 2.5\"/></svg></button>",
+      "css": ".ds-help { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 2px solid var(--amber-light, #ffd27a); border-radius: 50%; background: linear-gradient(165deg, #fbbf4a 0%, var(--amber, #f2a838) 45%, var(--amber-deep, #ec8b24) 100%); box-shadow: 0 2px 17px rgb(242 168 56 / 55%), inset 0 0 8px rgb(255 222 150 / 55%); color: var(--amber-ink, #421b08); cursor: pointer; } .ds-help:active { filter: brightness(1.1); } .ds-help:focus-visible { outline: 3px solid var(--ice, #cde3ee); outline-offset: 4px; }"
+    },
+    {
+      "name": "Filling Chip",
+      "kind": "chip",
+      "refersTo": "chip-filling",
+      "description": "Single choice with a color swatch.",
+      "html": "<button class=\"ds-chip\" aria-pressed=\"false\"><span class=\"ds-chip-swatch\" aria-hidden=\"true\"></span>Манго</button>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px; border: 2px solid var(--amber, #f2a838); border-radius: 999px; background: rgb(9 20 42 / 85%); color: var(--ice, #cde3ee); font: 500 17px Akt, system-ui, sans-serif; cursor: pointer; } .ds-chip[aria-pressed=\"true\"] { background: var(--amber, #f2a838); color: var(--amber-ink, #421b08); } .ds-chip:focus-visible { outline: 3px solid var(--ice, #cde3ee); outline-offset: 4px; } .ds-chip-swatch { width: 16px; height: 16px; border: 1px solid rgb(255 255 255 / 70%); border-radius: 50%; background: #ffd262; }"
+    },
+    {
+      "name": "Tray Item",
+      "kind": "button",
+      "refersTo": "tray-item",
+      "description": "Draggable cake decoration.",
+      "html": "<button class=\"ds-tray\" aria-label=\"Черника\"><svg viewBox=\"0 0 40 40\" aria-hidden=\"true\"><circle cx=\"20\" cy=\"21\" r=\"15\" fill=\"#3d4fa8\"/><circle cx=\"14\" cy=\"15\" r=\"5\" fill=\"#8d9df0\" opacity=\"0.7\"/><path d=\"M20 17l2 4 4 1-4 2-2 4-2-4-4-2 4-1Z\" fill=\"#1a2157\"/></svg></button>",
+      "css": ".ds-tray { width: 58px; height: 58px; padding: 8px; border: 2px solid var(--amber, #f2a838); border-radius: 14px; background: rgb(9 20 42 / 85%); cursor: grab; } .ds-tray svg { display: block; width: 100%; height: 100%; } .ds-tray:focus-visible { outline: 3px solid var(--ice, #cde3ee); outline-offset: 4px; } .ds-tray:disabled { border-color: rgb(205 227 238 / 30%); opacity: 0.45; cursor: default; }"
+    },
+    {
+      "name": "Card Back",
+      "kind": "card",
+      "refersTo": "card-back",
+      "description": "Frosted, face-down prediction card.",
+      "html": "<button class=\"ds-card-back\" aria-label=\"Карточка: перевернуть\"><svg viewBox=\"0 0 48 48\" aria-hidden=\"true\"><path d=\"M24 3l4.6 16.4L45 24l-16.4 4.6L24 45l-4.6-16.4L3 24l16.4-4.6Z\" fill=\"currentColor\"/></svg></button>",
+      "css": ".ds-card-back { display: flex; align-items: center; justify-content: center; width: 320px; max-width: 100%; height: 160px; border: 2px solid var(--amber-light, #ffd27a); border-radius: 16px; background: linear-gradient(150deg, #1c3f70 0%, var(--violet-deep, #1e2256) 55%, var(--night, #09142a) 100%); box-shadow: inset 0 0 22px rgb(205 227 238 / 45%), 0 10px 24px rgb(0 0 0 / 42%); color: var(--amber, #f2a838); cursor: pointer; } .ds-card-back svg { width: 64px; height: 64px; } .ds-card-back:focus-visible { outline: 3px solid var(--ice, #cde3ee); outline-offset: 4px; }"
+    },
+    {
+      "name": "Card Face",
+      "kind": "card",
+      "refersTo": "card-face",
+      "description": "Turned prediction card, the only light surface.",
+      "html": "<div class=\"ds-card-face\">Удача там, где ты рискнёшь</div>",
+      "css": ".ds-card-face { display: flex; align-items: center; justify-content: center; width: 320px; max-width: 100%; height: 160px; padding: 16px; border: 2px solid #9fe8cf; border-radius: 16px; background: linear-gradient(160deg, #f3faff, #cfe6f2); box-shadow: 0 10px 24px rgb(0 0 0 / 42%); color: var(--night, #09142a); font: 500 23px/1.3 Akt, system-ui, sans-serif; text-align: center; text-wrap: balance; }"
+    },
+    {
+      "name": "Date Drum",
+      "kind": "input",
+      "description": "Spinning number wheel of the date lock.",
+      "html": "<div class=\"ds-drum\" role=\"spinbutton\" tabindex=\"0\" aria-label=\"день\" aria-valuenow=\"1\"><span class=\"ds-drum-dim\">31</span><span>01</span><span class=\"ds-drum-dim\">02</span></div>",
+      "css": ".ds-drum { display: grid; grid-template-rows: repeat(3, 46px); justify-items: center; align-items: center; width: 96px; border-radius: 12px; background: linear-gradient(#050c1d 0%, #101f45 33%, rgb(242 168 56 / 26%) 33.4%, rgb(242 168 56 / 26%) 66.6%, #101f45 67%, #050c1d 100%); color: var(--ice, #cde3ee); font: 600 34px Akt, system-ui, sans-serif; font-variant-numeric: tabular-nums; cursor: grab; } .ds-drum-dim { opacity: 0.28; } .ds-drum:active { cursor: grabbing; } .ds-drum:focus-visible { outline: 3px solid var(--ice, #cde3ee); outline-offset: 4px; }"
+    },
+    {
+      "name": "Letter Panel",
+      "kind": "custom",
+      "refersTo": "panel-letter",
+      "description": "Night glass panel for long reading.",
+      "html": "<article class=\"ds-letter\" tabindex=\"0\">Оксана, с днём рождения! Пусть в твои 29 будет много радости.</article>",
+      "css": ".ds-letter { max-width: 440px; padding: 20px 22px; border: 1px solid rgb(205 227 238 / 30%); border-radius: 16px; background: rgb(8 17 38 / 88%); color: var(--ice, #cde3ee); font: 500 19px/1.55 Akt, system-ui, sans-serif; text-wrap: pretty; } .ds-letter:focus-visible { outline: 3px solid var(--ice, #cde3ee); outline-offset: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Answering Sky",
+    "overview": "A night on a frozen fjord. The landscape, the black ice and the gift are painted raster plates; over the painted sky a canvas aurora moves and answers every touch with a bright fold that ripples above the finger. When the player needs help, the lights lean towards the next thing to do.\n\nThe world is deep polar blue, lit green and violet from the sky. Warmth is rare and purposeful: amber controls, a golden trace on the ice, drifting sparks that stand in for fireflies. Interactive objects are crisp SVG and CSS placed into the painted scene, lit by the same sky.",
+    "keyCharacteristics": [
+      "Painted plates for scenery, canvas for living light, SVG/CSS for anything touched.",
+      "One rounded humanist sans in two weights.",
+      "Depth from glow, soft shadow and reflections on ice.",
+      "One screen per stage, no page scroll, no chrome."
+    ],
+    "rules": [
+      {
+        "name": "The Warm Means Touch Rule",
+        "body": "Among interface shapes, a warm fill or warm border says \"touch me\": buttons, chips, tray, card backs, balloons, candles. Warm light that is not a control (the bow, the trace, sparks, bursts) stays soft or painted.",
+        "section": "colors"
+      },
+      {
+        "name": "The Halo Rule",
+        "body": "Text that sits directly on the sky or ice carries a soft Halo Ink shadow (`0 2px 14px rgb(3 8 22 / 95%)` for prompts).",
+        "section": "typography"
+      },
+      {
+        "name": "The Mirror Ice Rule",
+        "body": "Things standing free over the open ice (the gift, the balloons, fireworks) are mirrored in it, dimmer and broken or squashed. Panels hide the reflections behind them.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** give anything tappable the amber fill, an amber border or a warm object shape.",
+      "**Do** set text in Akt 500 or 600, in Ice on the night and Polar Night on frost.",
+      "**Do** size stage UI with `--k` and keep pixel floors for text and touch targets.",
+      "**Do** put long reading on a night glass panel.",
+      "**Do** give every movement a reduced-motion form that fades or brightens and keeps the story whole."
+    ],
+    "donts": [
+      "**Don't** use the amber button gradient on something that cannot be tapped.",
+      "**Don't** set bare text on the sky or ice without a halo.",
+      "**Don't** redraw the landscape or the gift as flat vector; they are painted plates.",
+      "**Don't** freeze the aurora into wallpaper; it moves and answers touch.",
+      "**Don't** add a second warm accent hue for controls."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "6b6f29b1725c9d68933f9199f10c850f615ddc687810c815ef89b46dd41741bc"
+  }
+}

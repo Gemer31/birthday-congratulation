@@ -1,0 +1,174 @@
+.stage--cards {
+  display: flex;
+  flex-direction: column;
+  gap: calc(14 * var(--k));
+  padding: max(calc(var(--safe-top) + 12px), 6%) var(--safe-right) var(--help-space) var(--safe-left);
+}
+
+.stage .cards__prompt {
+  position: static;
+}
+
+.cards {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(20 * var(--k));
+}
+
+.card {
+  width: calc(320 * var(--k));
+  height: calc(160 * var(--k));
+  border-radius: calc(16 * var(--k));
+  perspective: 900px;
+}
+
+.card__inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card.is-flipped .card__inner {
+  transform: rotateY(180deg);
+}
+
+.card__side {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(16 * var(--k));
+  border: 2px solid var(--amber-light);
+  border-radius: calc(16 * var(--k));
+  box-shadow: 0 calc(10 * var(--k)) calc(24 * var(--k)) rgb(0 0 0 / 42%);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+/*
+ * backface-visibility alone is not honoured by WebKit here, so the hidden side is
+ * also switched off half-way through the turn.
+ */
+.card__back,
+.card__face {
+  transition: visibility 0s linear 0.18s;
+}
+
+.card__face,
+.card.is-flipped .card__back {
+  visibility: hidden;
+}
+
+.card.is-flipped .card__face {
+  visibility: visible;
+}
+
+.card__back {
+  transform: rotateY(0deg);
+  background: linear-gradient(150deg, #1c3f70 0%, var(--violet-deep) 55%, var(--night) 100%);
+  color: var(--amber);
+}
+
+/* Frost creeping in from the edges. */
+.card__back {
+  box-shadow:
+    inset 0 0 calc(22 * var(--k)) rgb(205 227 238 / 45%),
+    0 calc(10 * var(--k)) calc(24 * var(--k)) rgb(0 0 0 / 42%);
+}
+
+.card__star {
+  position: relative;
+  width: calc(64 * var(--k));
+  height: calc(64 * var(--k));
+}
+
+.card__constellation {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: #cde3ee;
+  stroke: rgb(205 227 238 / 45%);
+  stroke-width: 1;
+}
+
+.card__constellation circle {
+  stroke: none;
+}
+
+.card__frost {
+  position: absolute;
+  width: calc(58 * var(--k));
+  height: calc(58 * var(--k));
+  fill: none;
+  stroke: rgb(226 244 255 / 70%);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+}
+
+.card__frost--tl { top: 0; left: 0; }
+.card__frost--tr { top: 0; right: 0; transform: scaleX(-1); }
+.card__frost--bl { bottom: 0; left: 0; transform: scaleY(-1); }
+.card__frost--br { bottom: 0; right: 0; transform: scale(-1); }
+
+.card__face {
+  transform: rotateY(180deg);
+  border-color: #9fe8cf;
+  background: linear-gradient(160deg, #f3faff, #cfe6f2);
+  color: var(--night);
+  font-size: calc(23 * var(--k));
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+@media (min-aspect-ratio: 4/5) {
+  .stage--cards {
+    padding-top: calc(var(--safe-top) + 12px);
+  }
+
+  .cards {
+    flex-direction: row;
+    gap: calc(22 * var(--k));
+  }
+
+  .card {
+    width: calc(226 * var(--k));
+    height: calc(286 * var(--k));
+    /* Short screens: the prompt takes its share first. */
+    max-height: 100%;
+  }
+}
+
+/* No turning under reduced motion: the face simply fades in. */
+@media (prefers-reduced-motion: reduce) {
+  .card__inner,
+  .card.is-flipped .card__inner {
+    transform: none;
+    transform-style: flat;
+    -webkit-transform-style: flat;
+  }
+
+  .card__back,
+  .card__face {
+    transform: none;
+    transition: opacity 0.5s, visibility 0.5s;
+  }
+
+  .card__face {
+    opacity: 0;
+  }
+
+  .card.is-flipped .card__face {
+    opacity: 1;
+  }
+}

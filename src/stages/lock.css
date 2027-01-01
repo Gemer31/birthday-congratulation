@@ -1,0 +1,102 @@
+/* The shackle hangs over the front of the box, higher where the help button needs the room. */
+.lock {
+  position: absolute;
+  /* The second term leaves the lock's own height (228 units + arrows and borders) above help. */
+  top: min(44.5%, calc(100% - var(--help-space) - 228 * var(--k) - 94px));
+  left: calc(50% - 128 * var(--k));
+  width: calc(256 * var(--k));
+}
+
+.lock__shackle {
+  width: calc(96 * var(--k));
+  height: calc(46 * var(--k));
+  margin: 0 auto;
+  border: calc(12 * var(--k)) solid var(--amber);
+  border-bottom: 0;
+  border-radius: calc(48 * var(--k)) calc(48 * var(--k)) 0 0;
+  transform-origin: 0 100%;
+}
+
+.lock__body {
+  display: flex;
+  justify-content: center;
+  gap: calc(20 * var(--k));
+  padding: calc(8 * var(--k)) calc(16 * var(--k)) calc(12 * var(--k));
+  border: 2px solid var(--amber-light);
+  border-radius: calc(16 * var(--k));
+  background: rgb(9 20 42 / 92%);
+  box-shadow: 0 calc(10 * var(--k)) calc(30 * var(--k)) rgb(0 0 0 / 45%);
+}
+
+.drum {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: calc(96 * var(--k));
+}
+
+.drum__step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: max(44px, calc(40 * var(--k)));
+  color: var(--amber);
+}
+
+.drum__step svg {
+  width: calc(28 * var(--k));
+  height: calc(28 * var(--k));
+}
+
+.drum__window {
+  position: relative;
+  width: 100%;
+  height: calc(138 * var(--k));
+  overflow: hidden;
+  border-radius: calc(12 * var(--k));
+  /* The amber band in the middle marks the chosen number. */
+  background: linear-gradient(
+    #050c1d 0%,
+    #101f45 33%,
+    rgb(242 168 56 / 26%) 33.4%,
+    rgb(242 168 56 / 26%) 66.6%,
+    #101f45 67%,
+    #050c1d 100%
+  );
+  cursor: grab;
+  touch-action: none;
+}
+
+.drum__row {
+  position: absolute;
+  top: 33.333%;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 33.333%;
+  font-size: calc(34 * var(--k));
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.drum__caption {
+  margin-top: calc(2 * var(--k));
+  font-size: calc(18 * var(--k));
+  color: var(--ice);
+}
+
+@media (min-aspect-ratio: 4/5) {
+  .lock {
+    top: max(20%, calc(50% - 140 * var(--k)));
+    left: calc(70% - 128 * var(--k));
+  }
+
+  /* Short screens: a slightly shorter window makes room for the 44px arrows. */
+  .drum__window {
+    height: calc(126 * var(--k));
+  }
+}

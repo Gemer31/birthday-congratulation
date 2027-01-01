@@ -1,0 +1,456 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-12-31T13:29:49.620Z",
+  "comp": ".impeccable/mocks/comp-3.png",
+  "warnings": [
+    "region backdrop: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+  ],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 720,
+    "height": 1280
+  },
+  "aspect": 0.5625,
+  "orientation": "portrait",
+  "palette": [
+    {
+      "hex": "#09142a",
+      "coverage": 0.6273
+    },
+    {
+      "hex": "#163860",
+      "coverage": 0.1909
+    },
+    {
+      "hex": "#1e2256",
+      "coverage": 0.0767
+    },
+    {
+      "hex": "#154758",
+      "coverage": 0.0638
+    },
+    {
+      "hex": "#f2a738",
+      "coverage": 0.0413
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.3728,
+      "strength": 0.2388
+    },
+    {
+      "y": 0.8246,
+      "strength": 0.4917
+    },
+    {
+      "y": 0.8596,
+      "strength": 1
+    },
+    {
+      "y": 0.9167,
+      "strength": 0.2152
+    },
+    {
+      "y": 0.9518,
+      "strength": 0.8018
+    }
+  ],
+  "regions": [
+    {
+      "id": "backdrop",
+      "kind": "plate",
+      "note": "night sky with stars and green-violet aurora, snowy mountains on a high horizon, clear black ice mirroring the aurora; no gift, no trace, no text",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1280
+      },
+      "aspect": 0.5625,
+      "palette": [
+        {
+          "hex": "#09142a",
+          "coverage": 0.6273
+        },
+        {
+          "hex": "#163860",
+          "coverage": 0.1909
+        },
+        {
+          "hex": "#1e2256",
+          "coverage": 0.0767
+        },
+        {
+          "hex": "#154758",
+          "coverage": 0.0638
+        },
+        {
+          "hex": "#f2a738",
+          "coverage": 0.0413
+        }
+      ],
+      "detail": {
+        "energy": 18.5827
+      },
+      "medium": "raster",
+      "plate": "assets/plates/backdrop.png",
+      "text": null
+    },
+    {
+      "id": "gift",
+      "kind": "plate",
+      "note": "navy gift box with gold ribbon bow and its mirrored reflection on the ice",
+      "grid": null,
+      "box": {
+        "x": 0.2083,
+        "y": 0.4063,
+        "w": 0.3472,
+        "h": 0.2266
+      },
+      "px": {
+        "x": 150,
+        "y": 520,
+        "w": 250,
+        "h": 290
+      },
+      "aspect": 0.8621,
+      "palette": [
+        {
+          "hex": "#0b172f",
+          "coverage": 0.3911
+        },
+        {
+          "hex": "#1a3c65",
+          "coverage": 0.2285
+        },
+        {
+          "hex": "#194d5f",
+          "coverage": 0.2022
+        },
+        {
+          "hex": "#2a7d79",
+          "coverage": 0.0995
+        },
+        {
+          "hex": "#3fa087",
+          "coverage": 0.0787
+        }
+      ],
+      "detail": {
+        "energy": 20.0135
+      },
+      "medium": "raster",
+      "plate": "assets/plates/gift.png",
+      "text": null
+    },
+    {
+      "id": "trace",
+      "kind": "plate",
+      "note": "winding golden trace of light and sparks on the ice running toward the gift",
+      "grid": null,
+      "box": {
+        "x": 0.3083,
+        "y": 0.5508,
+        "w": 0.4028,
+        "h": 0.2969
+      },
+      "px": {
+        "x": 222,
+        "y": 705,
+        "w": 290,
+        "h": 380
+      },
+      "aspect": 0.7632,
+      "palette": [
+        {
+          "hex": "#0d192d",
+          "coverage": 0.6744
+        },
+        {
+          "hex": "#212424",
+          "coverage": 0.1509
+        },
+        {
+          "hex": "#514037",
+          "coverage": 0.0783
+        },
+        {
+          "hex": "#223c4d",
+          "coverage": 0.0694
+        },
+        {
+          "hex": "#735033",
+          "coverage": 0.027
+        }
+      ],
+      "detail": {
+        "energy": 27.6653
+      },
+      "medium": "raster",
+      "plate": "assets/plates/trace.png",
+      "text": null
+    },
+    {
+      "id": "headline",
+      "kind": "text",
+      "note": "line of text in pale blue-white: Тут кое-что для тебя",
+      "grid": null,
+      "box": {
+        "x": 0.1806,
+        "y": 0.7906,
+        "w": 0.6389,
+        "h": 0.0453
+      },
+      "px": {
+        "x": 130,
+        "y": 1012,
+        "w": 460,
+        "h": 58
+      },
+      "aspect": 7.931,
+      "palette": [
+        {
+          "hex": "#0a0f1e",
+          "coverage": 0.7702
+        },
+        {
+          "hex": "#cde3ee",
+          "coverage": 0.1382
+        },
+        {
+          "hex": "#282a2e",
+          "coverage": 0.0502
+        },
+        {
+          "hex": "#9baab4",
+          "coverage": 0.0271
+        },
+        {
+          "hex": "#667682",
+          "coverage": 0.0144
+        }
+      ],
+      "detail": {
+        "energy": 66.028
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 17,
+          "capHeightPx": 32.5,
+          "inkIsDark": false,
+          "allCaps": false,
+          "advance": 0.6154,
+          "advTall": 0.7077,
+          "advX": 0.6154,
+          "gap": 0.1231,
+          "xRatio": 0.7176,
+          "stemW": 0.1619,
+          "contrast": 1.131,
+          "serif": null,
+          "densTall": 0.5014,
+          "densX": 0.5311,
+          "weight": 0.5014
+        },
+        "widthClass": "normal",
+        "weightClass": "medium",
+        "chosen": {
+          "family": "Akt",
+          "weight": 500,
+          "fontSizePx": 46,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 17,
+            "capHeightPx": 32.6,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.6289,
+            "advTall": 0.3988,
+            "advX": 0.6289,
+            "gap": 0.1227,
+            "xRatio": 0.7363,
+            "stemW": 0.1605,
+            "contrast": 1.1236,
+            "serif": null,
+            "densTall": 0.7554,
+            "densX": 0.5334,
+            "weight": 0.7554
+          },
+          "stamp": "b6ba9451e21d"
+        }
+      }
+    },
+    {
+      "id": "open-button",
+      "kind": "control",
+      "note": "wide rounded amber button with soft warm glow",
+      "grid": null,
+      "box": {
+        "x": 0.1583,
+        "y": 0.8562,
+        "w": 0.6833,
+        "h": 0.0953
+      },
+      "px": {
+        "x": 114,
+        "y": 1096,
+        "w": 492,
+        "h": 122
+      },
+      "aspect": 4.0328,
+      "palette": [
+        {
+          "hex": "#f2a838",
+          "coverage": 0.5514
+        },
+        {
+          "hex": "#ec8b24",
+          "coverage": 0.2804
+        },
+        {
+          "hex": "#f7c85f",
+          "coverage": 0.0952
+        },
+        {
+          "hex": "#42190a",
+          "coverage": 0.0388
+        },
+        {
+          "hex": "#35281d",
+          "coverage": 0.0342
+        }
+      ],
+      "detail": {
+        "energy": 25.2471
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      }
+    },
+    {
+      "id": "open-label",
+      "kind": "text",
+      "note": "dark brown button label: Открыть",
+      "grid": null,
+      "box": {
+        "x": 0.3472,
+        "y": 0.8812,
+        "w": 0.3083,
+        "h": 0.0453
+      },
+      "px": {
+        "x": 250,
+        "y": 1128,
+        "w": 222,
+        "h": 58
+      },
+      "aspect": 3.8276,
+      "palette": [
+        {
+          "hex": "#f6ae3e",
+          "coverage": 0.7176
+        },
+        {
+          "hex": "#421b08",
+          "coverage": 0.2036
+        },
+        {
+          "hex": "#eebc5d",
+          "coverage": 0.0425
+        },
+        {
+          "hex": "#a47536",
+          "coverage": 0.0247
+        },
+        {
+          "hex": "#6f420c",
+          "coverage": 0.0117
+        }
+      ],
+      "detail": {
+        "energy": 25.3382
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 8,
+          "capHeightPx": 37.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5867,
+          "advTall": 0.9867,
+          "advX": 0.5867,
+          "gap": 0.1067,
+          "xRatio": 0.72,
+          "stemW": 0.1742,
+          "contrast": 1.1355,
+          "serif": null,
+          "densTall": 0.4758,
+          "densX": 0.613,
+          "weight": 0.4758
+        },
+        "widthClass": "normal",
+        "weightClass": "regular",
+        "chosen": {
+          "family": "Akt",
+          "weight": 600,
+          "fontSizePx": 53,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 8,
+            "capHeightPx": 37.6,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.5844,
+            "advTall": 0.9031,
+            "advX": 0.5844,
+            "gap": 0.1328,
+            "xRatio": 0.7172,
+            "stemW": 0.1812,
+            "contrast": 1.1646,
+            "serif": null,
+            "densTall": 0.4847,
+            "densX": 0.5999,
+            "weight": 0.4847
+          },
+          "stamp": "4a25f6217022"
+        }
+      }
+    }
+  ],
+  "compSha256": "47ac45a27b300dc53fea48626384a7705208c2681e735d43178171c6f78ad2b0",
+  "regionsSource": {
+    "path": ".impeccable\\build\\regions.json",
+    "sha256": "d3e7cdea64e85c496fa5ac3c572f9e709d450a2108704b09da216f1b8948158c"
+  }
+}

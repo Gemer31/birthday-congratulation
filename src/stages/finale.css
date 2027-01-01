@@ -1,0 +1,67 @@
+.stage--finale {
+  display: grid;
+  grid-template:
+    "stars" 30%
+    "letter" minmax(0, 1fr)
+    "again" auto / 100%;
+  justify-items: center;
+  align-items: center;
+  gap: calc(14 * var(--k));
+  padding:
+    calc(var(--safe-top) + 8px)
+    calc(var(--safe-right) + 6%)
+    calc(var(--safe-bottom) + 20px)
+    calc(var(--safe-left) + 6%);
+}
+
+.finale__stars {
+  grid-area: stars;
+  width: 100%;
+  height: 100%;
+}
+
+.letter {
+  grid-area: letter;
+  width: 100%;
+  max-width: calc(440 * var(--k));
+  max-height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: calc(20 * var(--k)) calc(22 * var(--k));
+  border: 1px solid rgb(205 227 238 / 30%);
+  border-radius: 16px;
+  background: rgb(8 17 38 / 88%);
+  font-size: max(16px, calc(19 * var(--k)));
+  line-height: 1.55;
+  text-wrap: pretty;
+  -webkit-user-select: text;
+  user-select: text;
+  touch-action: pan-y;
+}
+
+.letter p {
+  margin: 0;
+}
+
+.finale__again {
+  grid-area: again;
+  min-height: max(48px, calc(56 * var(--k)));
+  padding: 0 calc(30 * var(--k));
+  font-size: max(17px, calc(21 * var(--k)));
+}
+
+/* Wider screens: the title stays up in the sky, the lake below it is left open. */
+@media (min-aspect-ratio: 4/5) {
+  .stage--finale {
+    grid-template:
+      "stars letter" 42%
+      "lake letter" minmax(0, 1fr)
+      "lake again" auto / 1fr 1fr;
+    column-gap: 4%;
+    padding-block: calc(var(--safe-top) + 16px) calc(var(--safe-bottom) + 16px);
+  }
+
+  .letter {
+    align-self: end;
+  }
+}

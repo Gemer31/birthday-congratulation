@@ -1,0 +1,10 @@
+{
+  "regions": [
+    { "id": "backdrop", "kind": "plate", "pixelBox": { "x": 0, "y": 0, "w": 720, "h": 1280 }, "bleed": true, "note": "night sky with stars and green-violet aurora, snowy mountains on a high horizon, clear black ice mirroring the aurora; no gift, no trace, no text" },
+    { "id": "gift", "kind": "plate", "pixelBox": { "x": 150, "y": 520, "w": 250, "h": 290 }, "note": "navy gift box with gold ribbon bow and its mirrored reflection on the ice" },
+    { "id": "trace", "kind": "plate", "pixelBox": { "x": 222, "y": 705, "w": 290, "h": 380 }, "note": "winding golden trace of light and sparks on the ice running toward the gift" },
+    { "id": "headline", "kind": "text", "pixelBox": { "x": 130, "y": 1012, "w": 460, "h": 58 }, "note": "line of text in pale blue-white: Тут кое-что для тебя" },
+    { "id": "open-button", "kind": "control", "pixelBox": { "x": 114, "y": 1096, "w": 492, "h": 122 }, "note": "wide rounded amber button with soft warm glow" },
+    { "id": "open-label", "kind": "text", "pixelBox": { "x": 250, "y": 1128, "w": 222, "h": 58 }, "note": "dark brown button label: Открыть" }
+  ]
+}

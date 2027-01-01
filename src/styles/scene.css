@@ -1,0 +1,340 @@
+.app {
+  /* One reference pixel for stage UI, so it scales with the screen. */
+  --k: min(calc(100vw / 390), calc(100dvh / 760));
+  --help-space: calc(var(--safe-bottom) + 72px);
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.world {
+  position: absolute;
+  inset: 0;
+}
+
+/* The horizon sits at 35% of the image; this keeps it at 35% of any viewport. */
+.world__backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 35%;
+}
+
+/*
+ * Portrait composition: a 720x1280 frame as tall as the viewport, matching the
+ * backdrop's cover crop. --u is one comp pixel. Boxes are the measured spec.
+ */
+.scene {
+  --u: calc(100dvh / 1280);
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: calc(720 * var(--u));
+  height: 100%;
+  translate: -50% 0;
+}
+
+.gift,
+.scene__trace,
+.scene__headline,
+.scene__open {
+  position: absolute;
+}
+
+.gift {
+  left: 20.83%;
+  top: 40.63%;
+  width: 34.72%;
+  height: 22.66%;
+  pointer-events: none;
+}
+
+.gift img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/*
+ * Each face of the box mirrored about its own bottom edge (plate coordinates),
+ * so the reflection meets the box along both visible edges.
+ */
+.gift .gift__reflection {
+  transform-origin: 0 0;
+  opacity: 0.62;
+  filter: brightness(0.68);
+  -webkit-mask-image: linear-gradient(to top, transparent 2%, #000 48%);
+  mask-image: linear-gradient(to top, transparent 2%, #000 48%);
+}
+
+.gift .gift__reflection--left {
+  clip-path: polygon(0 0, 49.6% 0, 49.6% 61.5%, 20% 53.6%, 0 53.6%);
+  transform: translateY(96%) matrix(1, 0.63, 0, -1, 0, 0);
+}
+
+.gift .gift__reflection--right {
+  clip-path: polygon(49.6% 0, 100% 0, 100% 54%, 79.7% 54%, 49.6% 61.5%);
+  transform: translateY(147.6%) matrix(1, -0.575, 0, -1, 0, 0);
+}
+
+.scene__trace {
+  left: 28.9%;
+  top: 53.29%;
+  width: 42.72%;
+  height: 31.48%;
+  object-fit: cover;
+  pointer-events: none;
+  /* The trail dissolves at both ends, as it does under the headline in the comp. */
+  -webkit-mask-image: linear-gradient(transparent, #000 4%, #000 72%, transparent);
+  mask-image: linear-gradient(transparent, #000 4%, #000 72%, transparent);
+}
+
+.scene__headline {
+  left: 0;
+  right: 0;
+  top: calc(1010 * var(--u));
+  margin: 0;
+  font-size: calc(46 * var(--u));
+  font-weight: 500;
+  line-height: calc(58 * var(--u));
+  text-align: center;
+  white-space: nowrap;
+  color: var(--ice);
+  text-shadow: 0 calc(2 * var(--u)) calc(12 * var(--u)) rgb(3 8 22 / 80%);
+}
+
+/* Amber marks what can be touched. */
+.button-amber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--amber-light);
+  border-radius: calc(26 * var(--u));
+  background: linear-gradient(165deg, #fbbf4a 0%, var(--amber) 45%, var(--amber-deep) 100%);
+  box-shadow:
+    0 calc(4 * var(--u)) calc(28 * var(--u)) rgb(242 168 56 / 55%),
+    inset 0 0 calc(14 * var(--u)) rgb(255 222 150 / 55%);
+  color: var(--amber-ink);
+  font-weight: 600;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.button-amber:active {
+  filter: brightness(1.1);
+}
+
+.scene__open {
+  left: 16.6%;
+  top: 86%;
+  width: 66.8%;
+  height: 8.75%;
+  min-height: 44px;
+  font-size: calc(53 * var(--u));
+}
+
+/* The aurora is added on top of the painted sky. */
+.world__aurora {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: screen;
+}
+
+.world__night {
+  position: absolute;
+  inset: 0;
+  background: #02050f;
+  opacity: 0;
+}
+
+.fx {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.gift .gift__part--base {
+  clip-path: polygon(0 36.6%, 20% 36.6%, 49.6% 43.4%, 79.7% 36.8%, 100% 36.8%, 100% 100%, 0 100%);
+}
+
+.gift .gift__part--lid {
+  clip-path: polygon(0 0, 100% 0, 100% 36.8%, 79.7% 36.8%, 49.6% 43.4%, 20% 36.6%, 0 36.6%);
+}
+
+.gift .gift__part--lid.is-untied {
+  clip-path: polygon(20% 27.9%, 33% 26.5%, 50% 25.6%, 66% 25.7%, 79.7% 26.1%, 79.7% 36.8%, 49.6% 43.4%, 20% 36.6%);
+}
+
+.gift .gift__part--bow-left {
+  clip-path: polygon(30% 14%, 50.5% 14%, 50.5% 28.5%, 30% 28.5%);
+  transform-origin: 50% 27%;
+}
+
+.gift .gift__part--bow-right {
+  clip-path: polygon(50.5% 14%, 70% 14%, 70% 28.5%, 50.5% 28.5%);
+  transform-origin: 50% 27%;
+}
+
+/* Warm light inside the opened box. */
+.gift__inside {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 30% 9% at 50% 38%, #fff3c4, #f2a838 55%, #7a3d0d);
+  clip-path: polygon(20% 36.6%, 50.3% 31%, 79.7% 36.8%, 49.6% 43.4%);
+  opacity: 0;
+}
+
+.gift--close {
+  left: 22%;
+  top: 25%;
+  width: 56%;
+  height: 36.6%;
+}
+
+/* Stages lay out against the screen, not the (wider) portrait frame around the box. */
+.stage {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(50% - 50vw);
+  width: 100vw;
+}
+
+.prompt {
+  position: absolute;
+  top: max(calc(var(--safe-top) + 16px), 10%);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 0 7%;
+  font-size: calc(30 * var(--k));
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
+  text-shadow: 0 2px 14px rgb(3 8 22 / 95%);
+}
+
+.help {
+  position: absolute;
+  bottom: calc(var(--safe-bottom) + 14px);
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  transform: translateX(-50%);
+  animation: help-in 0.5s ease-out;
+}
+
+.help[hidden] {
+  display: none;
+}
+
+/* On the first screen the bottom belongs to the open button. */
+[data-stage="entry"] .help {
+  bottom: 22%;
+}
+
+@keyframes help-in {
+  from { opacity: 0; }
+}
+
+.is-hinted {
+  animation: hint 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes hint {
+  from { filter: drop-shadow(0 0 2px rgb(255 190 80 / 20%)); }
+  to { filter: drop-shadow(0 0 18px rgb(255 190 80 / 95%)); }
+}
+
+.noscript {
+  position: fixed;
+  inset: auto 0 2rem;
+  text-align: center;
+}
+
+/* Landscape and desktop: the box stands in the middle of the wider fjord. */
+@media (min-aspect-ratio: 4/5) {
+  .app {
+    --k: min(1.6px, calc(100vw / 780), calc(100dvh / 420));
+  }
+
+  .scene {
+    left: 0;
+    width: 100%;
+    translate: none;
+  }
+
+  .gift {
+    left: calc(50% - 22dvh * 250 / 290);
+    top: 22%;
+    width: calc(44dvh * 250 / 290);
+    height: 44%;
+  }
+
+  .scene__trace {
+    left: calc(50% - 6.3dvh);
+    top: 47.6%;
+    width: calc(37.4dvh * 290 / 380);
+    height: 37.4%;
+  }
+
+  .scene__headline {
+    top: 70%;
+    font-size: clamp(20px, 6dvh, 44px);
+    line-height: 1.2;
+  }
+
+  .scene__open {
+    left: calc(50% - min(210px, 30%));
+    top: 82%;
+    width: min(420px, 60%);
+    height: max(48px, 12%);
+    border-radius: 16px;
+    font-size: clamp(20px, 6dvh, 46px);
+  }
+
+  .gift--close {
+    left: calc(30% - 34dvh * 250 / 290);
+    top: 18%;
+    width: calc(68dvh * 250 / 290);
+    height: 68%;
+  }
+
+  .help {
+    right: calc(var(--safe-right) + 16px);
+    left: auto;
+    transform: none;
+  }
+
+  /* At the bottom it would cover the open button. */
+  [data-stage="entry"] .help {
+    top: calc(var(--safe-top) + 12px);
+    bottom: auto;
+  }
+
+  /* On the right it would cover the month drum, at the top the prompt. */
+  [data-stage="lock"] .help {
+    right: auto;
+    left: calc(var(--safe-left) + 16px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-hinted {
+    animation: none;
+    filter: drop-shadow(0 0 14px rgb(255 190 80 / 95%));
+  }
+}

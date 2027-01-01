@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scaffold reference: comp-3.png</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Akt:wght@500&family=Akt:wght@600&display=swap">
+  <link rel="stylesheet" href="layout.css">
+  <style>html,body{margin:0}body{background:#09142a}.region{box-sizing:border-box}.region.text p{white-space:pre-wrap}</style>
+</head>
+<body>
+<!-- Reference only. Every region sits at its measured box inside a comp-aspect frame. Take the boxes (layout.css), keep your own semantic structure. -->
+<main class="comp-frame" style="max-width:720px">
+  <figure class="r-backdrop region plate" data-region="backdrop"><img src="../../../assets/plates/backdrop.png" alt="" style="width:100%;height:100%;object-fit:contain;object-position:top left"></figure>
+  <figure class="r-gift region plate" data-region="gift"><img src="../../../assets/plates/gift.png" alt="" style="width:100%;height:100%;object-fit:contain;object-position:top left"></figure>
+  <figure class="r-trace region plate" data-region="trace"><img src="../../../assets/plates/trace.png" alt="" style="width:100%;height:100%;object-fit:contain;object-position:top left"></figure>
+  <div class="r-headline region text" data-region="headline"><!-- line of text in pale blue-white: Тут кое-что для тебя --><p style="font-size:var(--r-headline-font);font-family:var(--r-headline-family),sans-serif;font-weight:var(--r-headline-weight);line-height:1.05;margin:0">headline</p></div>
+  <div class="r-open-button region control" data-region="open-button"><!-- wide rounded amber button with soft warm glow: match the control's lettering and visible shape to the crop (comp-spec.mjs --crop open-button); a control need not have button chrome --></div>
+  <div class="r-open-label region text" data-region="open-label"><!-- dark brown button label: Открыть --><p style="font-size:var(--r-open-label-font);font-family:var(--r-open-label-family),sans-serif;font-weight:var(--r-open-label-weight);line-height:1.05;margin:0">open-label</p></div>
+</main>
+</body>
+</html>
